@@ -1,0 +1,1 @@
+Here is my final and finished portofolio. While working on other projects i also worked on this and it is probably one of the best sites i have EVER pulled off. 4 months in the making with a lot of sweat and tears as well as a BUNCH of coding. Im really happy with how this turned out. And here my freelance journey starts
